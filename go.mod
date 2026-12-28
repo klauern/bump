@@ -3,7 +3,7 @@ module github.com/klauern/bump
 go 1.25.0
 
 require (
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/go-git/go-git/v5 v5.19.2
 	github.com/urfave/cli/v2 v2.27.7
 	gopkg.in/ini.v1 v1.67.3
